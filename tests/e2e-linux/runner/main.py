@@ -260,6 +260,8 @@ def main(argv: list[str]) -> int:
     import scenarios
     from runner import gate, legs, report, session, stage, verdict
 
+import utils.transport
+import utils.session
     tiers = (args.tier,) if args.tier else TIER_CHOICES
     selected_ids = ({name.strip() for name in args.leg.split(",")} if args.leg
                     else {leg.id for leg in legs.REGISTRY})
